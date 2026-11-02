@@ -1,0 +1,2 @@
+This website is going to be about veganism and how one can go vegan and its health benefits and benefits to our environment.
+This website is planned to be primarily used by vegans or those thinking about going vegan.
